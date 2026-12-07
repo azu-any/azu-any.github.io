@@ -1,24 +1,40 @@
-# Online Portfolio
+# azuanymila.me
 
-This is my personal online [portfolio](https://azuanymila.me/). 
+My personal portfolio built with Next.js and deployed as a static site on GitHub Pages.
 
-https://github.com/user-attachments/assets/f0e55082-f198-4e0a-a1ca-d762e2bdee83
+Live at [azuanymila.me](https://azuanymila.me).
 
-![Watch the demo](https://raw.githubusercontent.com/azu-any/azu-any.github.io/main/assets/portfolio.png)
+![Hero section of azuanymila.me](docs/preview-hero.webp)
 
-The website is hosted on GitHub Pages.
+![Featured work section of azuanymila.me](docs/preview-work.webp)
 
-## Features
-* 3D animated background
-* Smooth page transitions
-* Responsive design
-* Contact form
-* Timeline of work experience
+## Stack
 
+- Next.js 15 (App Router, `output: "export"`)
+- TypeScript
+- Tailwind CSS
+- Lucide icons
 
-## Built With
-* JavaScript
-* React.js
-* Three.js
-* Framer Motion
-* TailwindCSS
+## Highlights
+
+- Bilingual support (English / Spanish) with a toggle in the navbar
+- Light and dark mode (follows system preference by default, saved in `localStorage`)
+- Scroll-synced Featured Work preview and a separate `/projects` page for additional projects
+- Accessible semantic landmarks, keyboard navigation, descriptive alt text, and `prefers-reduced-motion` support
+- All portfolio content and image paths live in `src/data/portfolio.ts` and `src/data/translations.ts`, with images organized by folder under `public/images/`
+
+## Running locally
+
+```bash
+npm install
+npm run dev
+```
+
+## Static export
+
+```bash
+npm run typecheck
+npm run build
+```
+
+The static build is exported to `out/`.
