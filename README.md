@@ -1,6 +1,6 @@
 # azuanymila.me
 
-My personal portfolio built with Next.js and deployed as a static site on GitHub Pages.
+My personal portfolio built with Next.js and deployed as a static site on Cloudflare Workers.
 
 Live at [azuanymila.me](https://azuanymila.me).
 
@@ -30,11 +30,11 @@ npm install
 npm run dev
 ```
 
-## Static export
+## Static export & Cloudflare Workers
 
 ```bash
 npm run typecheck
 npm run build
 ```
 
-The static build is exported to `out/`.
+The static build is exported to `out/` and served via `wrangler.jsonc` (`npm run build` → `npx wrangler deploy`).
