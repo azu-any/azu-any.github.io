@@ -131,6 +131,18 @@ function PuzzlePreviewGraphic({
                     <circle cx="148" cy="54" r="13" fill={cardFill} stroke={strokeInk} strokeWidth="1.5" />
                   </>
                 )}
+                {project.diagram === "readme" && (
+                  <>
+                    <rect x="28" y="8" width="140" height="92" rx="8" fill={cardFill} stroke={strokeInk} strokeWidth="1.5" />
+                    <rect x="40" y="20" width="52" height="7" rx="3.5" fill={strokeTeal} />
+                    <rect x="130" y="19" width="26" height="9" rx="4.5" fill={accentFill} stroke={strokeTeal} strokeWidth="1" />
+                    <line x1="40" y1="38" x2="154" y2="38" stroke={strokeInk} strokeWidth="1.4" opacity="0.45" />
+                    <line x1="40" y1="48" x2="138" y2="48" stroke={strokeInk} strokeWidth="1.4" opacity="0.45" />
+                    <rect x="40" y="60" width="116" height="28" rx="5" fill={accentFill} stroke={strokeTeal} strokeWidth="1.2" />
+                    <line x1="50" y1="71" x2="96" y2="71" stroke={strokeTeal} strokeWidth="1.6" />
+                    <line x1="50" y1="80" x2="124" y2="80" stroke={strokeInk} strokeWidth="1.3" opacity="0.55" />
+                  </>
+                )}
               </g>
             )}
           </g>

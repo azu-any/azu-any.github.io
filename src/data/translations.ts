@@ -294,6 +294,14 @@ const PROJECT_ES: Record<
     imageAlt:
       "Primera página del artículo de investigación publicado en Springer LNCS por Azuany Mila-Cerón sobre coherencia en imágenes generadas por IA.",
   },
+  "readme-blog": {
+    type: "Next.js 15 · Blog Bilingüe en MDX",
+    connection:
+      "Blog personal de ingeniería y cuaderno de proyectos con bitácoras de construcción, decisiones de arquitectura y artículos de accesibilidad en inglés y español con resaltado Shiki y RSS estático.",
+    linkLabel: "Leer el blog",
+    imageAlt:
+      "Esquema minimalista del blog de ingeniería bilingüe readme.azuanymila.me mostrando un artículo editorial y un bloque de código MDX.",
+  },
   qcourse: {
     type: "Computación Cuántica · Classiq",
     connection:

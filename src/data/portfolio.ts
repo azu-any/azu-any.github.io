@@ -24,7 +24,7 @@ export interface ProjectItem {
   imagePosition?: string;
   secondaryImage?: string;
   secondaryImageAlt?: string;
-  diagram?: "abacus" | "pdf-tree" | "quantum";
+  diagram?: "abacus" | "pdf-tree" | "quantum" | "readme";
   quadSlot: "tl" | "tr" | "bl" | "br";
 }
 
@@ -266,6 +266,24 @@ export const FEATURED_PROJECTS: readonly ProjectItem[] = [
       "Sample comparison image evaluated in the AI image coherence research study.",
     imagePosition: "center top",
     quadSlot: "tr",
+  },
+  {
+    id: "readme-blog",
+    number: "08",
+    name: "readme.azuanymila.me",
+    category: "education",
+    type: "Next.js 15 · Bilingual MDX Blog",
+    tags: ["Next.js", "MDX", "TypeScript", "Shiki", "Cloudflare Workers"],
+    missingPiece:
+      "Project stories and architectural trade-offs often get lost in private notes instead of helping other builders learn from the journey.",
+    connection:
+      "Personal engineering blog and project notebook sharing build logs, architectural trade-offs, and accessibility write-ups in English and Spanish with Shiki highlighting and static RSS.",
+    link: "https://readme.azuanymila.me",
+    linkLabel: "Read the blog",
+    diagram: "readme",
+    imageAlt:
+      "Minimalist schematic of the readme.azuanymila.me bilingual engineering blog showing an editorial article layout and MDX code block.",
+    quadSlot: "bl",
   },
 ] as const;
 
