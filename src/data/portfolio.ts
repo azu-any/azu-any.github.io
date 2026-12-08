@@ -127,8 +127,30 @@ export const DISCIPLINE_STRIP = [
 
 export const FEATURED_PROJECTS: readonly ProjectItem[] = [
   {
-    id: "abacus",
+    id: "cebada-ai",
     number: "01",
+    name: "Cebada/AI",
+    category: "ai",
+    type: "AgriTech AI · FIRA 2026",
+    tags: ["Spatial ML", "TypeScript", "AgriTech", "FIRA 2026"],
+    missingPiece:
+      "Malting barley growers and agricultural lenders lack transparent, parcel-level yield estimates with honest confidence intervals.",
+    connection:
+      "Parcel-level malting barley yield estimator (t/ha) across Hidalgo, Puebla, and Tlaxcala using distance- and municipality-weighted spatial modeling with confidence intervals.",
+    link: "https://cebada.app",
+    linkLabel: "Launch live app",
+    image: "/images/projects/cebada/hero.webp",
+    imageAlt:
+      "Cebada/AI web app hero interface showing topographic map contours and parcel yield estimation across Hidalgo, Puebla, and Tlaxcala.",
+    secondaryImage: "/images/projects/cebada/model.webp",
+    secondaryImageAlt:
+      "Cebada/AI spatial model visualization showing isometric parcel weighting layers by distance and municipality.",
+    imagePosition: "center center",
+    quadSlot: "tl",
+  },
+  {
+    id: "abacus",
+    number: "02",
     name: "Speakable Tactile Abacus",
     category: "accessibility",
     type: "Hardware HCI · ESP32",
