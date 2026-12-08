@@ -238,9 +238,9 @@ const PROJECT_ES: Record<
   Partial<Pick<ProjectItem, "name" | "type" | "connection" | "linkLabel" | "imageAlt">>
 > = {
   "cebada-ai": {
-    type: "IA Agrícola · Reto FIRA 2026",
+    type: "1er Lugar · IA Agrícola · FIRA 2026",
     connection:
-      "Estimador de rendimiento de cebada maltera (t/ha) por parcela en Hidalgo, Puebla y Tlaxcala mediante modelado espacial ponderado por distancia y municipio con intervalos de confianza.",
+      "1er lugar en el Reto AgroCebada FIRA 2026 con un estimador de rendimiento de cebada maltera (t/ha) por parcela en Hidalgo, Puebla y Tlaxcala mediante modelado espacial ponderado por distancia y municipio.",
     linkLabel: "Abrir app en vivo",
     imageAlt:
       "Interfaz principal de Cebada/AI con curvas topográficas y estimación de rendimiento por parcela en Hidalgo, Puebla y Tlaxcala.",

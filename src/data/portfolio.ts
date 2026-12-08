@@ -131,12 +131,12 @@ export const FEATURED_PROJECTS: readonly ProjectItem[] = [
     number: "01",
     name: "Cebada/AI",
     category: "ai",
-    type: "AgriTech AI · FIRA 2026",
-    tags: ["Spatial ML", "TypeScript", "AgriTech", "FIRA 2026"],
+    type: "1st Place · AgriTech AI · FIRA 2026",
+    tags: ["1st Place", "Spatial ML", "TypeScript", "AgriTech", "FIRA 2026"],
     missingPiece:
       "Malting barley growers and agricultural lenders lack transparent, parcel-level yield estimates with honest confidence intervals.",
     connection:
-      "Parcel-level malting barley yield estimator (t/ha) across Hidalgo, Puebla, and Tlaxcala using distance- and municipality-weighted spatial modeling with confidence intervals.",
+      "Won 1st Place at Reto AgroCebada FIRA 2026 with a parcel-level malting barley yield estimator (t/ha) across Hidalgo, Puebla, and Tlaxcala using distance- and municipality-weighted spatial modeling.",
     link: "https://cebada.app",
     linkLabel: "Launch live app",
     image: "/images/projects/cebada/hero.webp",
