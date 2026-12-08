@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://azuanymila.me/sitemap.xml

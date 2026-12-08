@@ -6,6 +6,9 @@ export const metadata: Metadata = {
   title: `More Projects — ${SITE_META.brand}`,
   description:
     "Additional open education, quantum computing, and research pieces built by Azuany Mila.",
+  alternates: {
+    canonical: "/projects",
+  },
 };
 
 export default function MoreProjectsPage() {
