@@ -162,6 +162,10 @@ export const FEATURED_PROJECTS: readonly ProjectItem[] = [
     diagram: "abacus",
     imageAlt:
       "Minimalist schematic diagram of a four-column tactile abacus with raised teal and ivory beads sliding along vertical rods.",
+    secondaryImage: "/images/projects/abacus/abacus.webp",
+    secondaryImageAlt:
+      "A tactile abacus with 3D printed beads on vertical rods, built with Hall sensors.",
+    imagePosition: "center center",
     quadSlot: "tl",
   },
   {
@@ -243,6 +247,10 @@ export const FEATURED_PROJECTS: readonly ProjectItem[] = [
     diagram: "pdf-tree",
     imageAlt:
       "Diagram showing an untagged flat PDF document transforming into a structured, screen-reader-accessible tagged document.",
+    secondaryImage: "/images/projects/pdf/reading-order-layer.webp",
+    secondaryImageAlt:
+      "A visual diagram illustrating the hierarchical structure of a tagged PDF document, showing the reading order of elements.",
+    imagePosition: "center center",
     quadSlot: "tl",
   },
   {
@@ -417,9 +425,15 @@ export const EXPERIENCES: readonly ExperienceRole[] = [
     ],
     photos: [
       {
-        src: "/images/work/apple/view.webp",
-        alt: "Azuany Mila standing outside the curved glass facade of Apple Park on a sunny Cupertino afternoon.",
+        src: "/images/work/apple/azuany.webp",
+        alt: "Azuany Mila posing inside Apple Park.",
         caption: "Summer 2025 on the Xcode Previews team at Apple Park",
+        position: "center center",
+      },
+      {
+        src: "/images/work/apple/ducks.webp",
+        alt: "A group of ducks walking at Apple Park.",
+        caption: "Ducks at Apple Park",
         position: "center center",
       },
     ],

@@ -372,7 +372,8 @@ const EXPERIENCE_ES: Record<
       "Integré sugerencias contextuales con LLM para reducir la carga cognitiva al depurar jerarquías complejas de vistas.",
     ],
     photoAlts: [
-      "Azuany Mila de pie frente a la fachada curva de cristal de Apple Park en una tarde soleada en Cupertino.",
+      "Azuany Mila posando dentro de Apple Park en Cupertino.",
+      "Un grupo de patos caminando por los jardines de Apple Park.",
     ],
   },
   "developer-academy-unina": {
